@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jack Doe - Senior React Developer</title>
+    <style>
+        /* General Reset and Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #333;
+            background-color: #f7f7f7;
+            padding: 20px;
+        }
+        .container {
+            max-width: 900px;
+            margin: 30px auto;
+            background: #fff;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            background: linear-gradient(135deg, #e3f2fd 0%, #ffffff 100%);
+        }
+
+        /* Header */
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 2px solid #0073e6;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+        .header h1 {
+            font-size: 36px;
+            font-weight: 600;
+            color: #1c1e21;
+        }
+        .header .contact-info {
+            text-align: right;
+            font-size: 14px;
+        }
+        .header .contact-info a {
+            color: #0073e6;
+            text-decoration: none;
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        /* Section Styles */
+        .section {
+            margin-bottom: 30px;
+        }
+        .section h2 {
+            font-size: 26px;
+            color: #1c1e21;
+            font-weight: 600;
+            border-bottom: 2px solid #0073e6;
+            padding-bottom: 5px;
+            margin-bottom: 15px;
+        }
+        .section p {
+            font-size: 16px;
+            line-height: 1.7;
+            color: #555;
+        }
+
+        /* Experience & Education */
+        .job, .degree {
+            margin-bottom: 20px;
+            padding: 15px;
+            background: #f0f4f8;
+            border-left: 4px solid #0073e6;
+            border-radius: 5px;
+        }
+        .job h3, .degree h3 {
+            font-size: 20px;
+            color: #333;
+            font-weight: 600;
+        }
+        .job .company, .degree .institution {
+            font-size: 18px;
+            color: #0073e6;
+            font-weight: 500;
+        }
+        .job .date, .degree .date {
+            font-size: 14px;
+            color: #888;
+        }
+        .job ul, .degree ul {
+            list-style-type: none;
+            padding-left: 20px;
+            margin-top: 10px;
+        }
+        .job li, .degree li {
+            font-size: 16px;
+            margin-bottom: 5px;
+        }
+
+        /* Skills & Languages */
+        .skills ul, .languages ul {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            padding-left: 0;
+        }
+        .skills li, .languages li {
+            font-size: 16px;
+            background-color: #0073e6;
+            color: #fff;
+            padding: 8px 12px;
+            border-radius: 20px;
+            transition: all 0.3s ease-in-out;
+        }
+        .skills li:hover, .languages li:hover {
+            background-color: #004f93;
+        }
+
+        /* Key Achievements */
+        .achievements ul {
+            padding-left: 20px;
+            list-style-type: square;
+        }
+        .achievements li {
+            font-size: 16px;
+            color: #333;
+            margin-bottom: 8px;
+        }
+
+        /* Footer */
+        .footer {
+            text-align: center;
+            margin-top: 30px;
+            color: #777;
+        }
+
+        /* Hover Effects */
+        .header h1:hover {
+            color: #0073e6;
+            cursor: pointer;
+        }
+
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <!-- Header -->
+    <div class="header">
+        <div>
+            <h1>Jack Doe</h1>
+            <p>Senior React Developer | Full-Stack Engineer | REST API | Innovative Design</p>
+        </div>
+        <div class="contact-info">
+            <a href="mailto:liamkattar@gmail.com">liamkattar@gmail.com</a>
+            <a href="https://atomic-task.com/">Website</a>
+            <p>Location: Singapore</p>
+        </div>
+    </div>
+
+    <!-- Summary -->
+    <div class="section">
+        <h2>Summary</h2>
+        <p>Results-oriented Full Stack Developer with 5+ years of experience in developing and maintaining web applications, specializing in scalable solutions. Expertise in both front-end and back-end development with proficiency in modern technologies such as React, Node.js, and PostgreSQL. Passionate about clean code, performance optimization, and staying updated with the latest technologies.</p>
+    </div>
+
+    <!-- Experience -->
+    <div class="section">
+        <h2>Experience</h2>
+
+        <div class="job">
+            <h3>Senior Backend Developer</h3>
+            <p class="company">Apple</p>
+            <p class="date">06/2023 - 09/2025</p>
+            <p>Designed and developed microservices architecture, improving scalability and system reliability for high-traffic applications. Optimized backend performance by refactoring legacy code, reducing response time by 40%.</p>
+            <ul>
+                <li>Utilized AWS Lambda for serverless functions, reducing operational costs by 30%.</li>
+                <li>Implemented Real-time chatting using Firebase RDB and authentication using Firebase Store and Auth.</li>
+                <li>Built Web pages using MEVN stack.</li>
+            </ul>
+        </div>
+
+        <div class="job">
+            <h3>Senior Full Stack Web Developer</h3>
+            <p class="company">Tech Solutions Inc</p>
+            <p class="date">01/2020 - 04/2023</p>
+            <p>Built and maintained a customer portal using React for the front-end and Node.js for the back-end, serving over 50,000 users worldwide.</p>
+            <ul>
+                <li>Integrated third-party APIs (Stripe, PayPal) for secure online transactions.</li>
+                <li>Refactored codebase for improved modularity, reducing development time by 20%.</li>
+                <li>Worked with back-end REST API and created a docker development environment.</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Education -->
+    <div class="section">
+        <h2>Education</h2>
+
+        <div class="degree">
+            <h3>Bachelor of Science in Electrical Engineering</h3>
+            <p class="institution">National University of Singapore</p>
+            <p class="date">Date Period</p>
+            <p>Relevant Courses: Web Development, Cloud Computing, Data Structures, Algorithms, Database Management.</p>
+        </div>
+    </div>
+
+    <!-- Key Achievements -->
+    <div class="section achievements">
+        <h2>Key Achievements</h2>
+        <ul>
+            <li>Designed and developed a job board platform for posting job openings and applying for positions.</li>
+            <li>Developed a real-time chat application using WebSocket.</li>
+            <li>Built over 50 dynamic components for a responsive UI.</li>
+        </ul>
+    </div>
+
+    <!-- Skills -->
+    <div class="section skills">
+        <h2>Skills</h2>
+        <ul>
+            <li>React.js</li>
+            <li>Vue.js</li>
+            <li>HTML5</li>
+            <li>CSS3</li>
+            <li>SASS</li>
+            <li>PostgreSQL</li>
+            <li>MongoDB</li>
+            <li>MySQL</li>
+            <li>AWS EC2</li>
+            <li>Git</li>
+            <li>Docker</li>
+            <li>Heroku</li>
+        </ul>
+    </div>
+
+    <!-- Languages -->
+    <div class="section languages">
+        <h2>Languages</h2>
+        <ul>
+            <li>English: Fluent (Advanced)</li>
+        </ul>
+    </div>
+
+    <div class="footer">
+        <p>&copy; 2025 Jack Doe. All rights reserved.</p>
+    </div>
+</div>
+
+</body>
+</html>
+D
